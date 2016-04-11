@@ -5,7 +5,7 @@ This project aims to develop an algorithm for footstep planning and gait traject
 
 ![Plan of Action](https://github.com/rmrafferty/Walk_Planner/blob/master/Motion%20plannning%20project_1.jpg)
 
-2. Discussions
+2.Discussions
 ![](https://github.com/rmrafferty/Walk_Planner/blob/master/Motion%20plannning%20project_2.jpg)
 
 ![](https://github.com/rmrafferty/Walk_Planner/blob/master/Motion%20plannning%20project_3.jpg)
